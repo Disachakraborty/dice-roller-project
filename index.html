@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div>
+                <h1>🎲 Dice Roller</h1>
+                <p>Roll the dice and test your luck!</p>
+            </div>
+            <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">
+                🌙
+            </button>
+        </header>
+        <main class="dice-card">
+
+            <div class="dice-container">
+                <div id="dice" class="dice">
+                    <span id="diceNumber">⚄</span>
+                </div>
+            </div>
+            <div class="result">
+                <p>YOU ROLLED</p>
+                <h2 id="resultNumber">5</h2>
+            </div>
+            <button id="rollBtn" class="roll-btn">
+                🎲 Roll Dice
+            </button>
+            <section class="history-section">
+                <div class="history-header">
+                    <h3>Roll History</h3>
+                    <button id="clearBtn" class="clear-btn">
+                        Clear
+                    </button>
+                </div>
+                <div id="history" class="history">
+                    <span class="empty-history">
+                        No rolls yet
+                    </span>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>Made with HTML • CSS • JavaScript</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
